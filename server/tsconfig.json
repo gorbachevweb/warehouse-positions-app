@@ -1,0 +1,67 @@
+{
+    "compilerOptions": {
+        "allowImportingTsExtensions": true,
+        "noEmit": true,
+        "target": "ES2024",
+        "lib": [
+            "ES2024"
+        ],
+        "module": "CommonJS",
+        "moduleResolution": "Node",
+        "outDir": "./dist",
+        "rootDir": "..",
+        "sourceMap": true,
+        "declaration": true,
+        "declarationMap": true,
+        "strict": true, // Strict Type Checking (все проверки включены)
+        "noImplicitAny": true,
+        "strictNullChecks": true,
+        "strictFunctionTypes": true,
+        "strictBindCallApply": true,
+        "strictPropertyInitialization": true,
+        "noImplicitThis": true,
+        "useUnknownInCatchVariables": true,
+        "alwaysStrict": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "noImplicitReturns": true,
+        "noFallthroughCasesInSwitch": true,
+        "noUncheckedIndexedAccess": true,
+        "noImplicitOverride": true,
+        "exactOptionalPropertyTypes": true,
+        "noPropertyAccessFromIndexSignature": true,
+        "allowSyntheticDefaultImports": true,
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
+        "resolveJsonModule": true,
+        "moduleDetection": "force",
+        "paths": {
+            "@/*": [
+                "./src/*"
+            ]
+        },
+        "types": [ // Types (для Node.js)
+            "node",
+            "express"
+        ],
+        "skipLibCheck": true,
+        "removeComments": true,
+        "experimentalDecorators": true,
+        "emitDecoratorMetadata": true
+    },
+    "include": [
+        "src/**/*",
+        "../shared/**/*"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist"
+    ],
+    "ts-node": {
+        "transpileOnly": true, // Отключает проверку типов
+        "files": true,
+        "compilerOptions": {
+            "module": "CommonJS" // Важно для ts-node
+        }
+    }
+}

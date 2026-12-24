@@ -1,0 +1,27 @@
+{
+  "name": "my-app",
+  "version": "1.0.0",
+  "scripts": {
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "start:server": "cd server && npm run start",
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "start": "concurrently \"npm run dev:client\" \"npm run start:server\"",
+    "build:client": "cd client && npm run build",
+    "build:server": "cd server && npm run build",
+    "build": "npm run build:client && npm run build:server",
+    "install:all": "npm run install:client && npm run install:server",
+    "test:client": "cd client && npm run test:run",
+    "test:server": "cd server && npm run test:run",
+    "test": "npm run test:client"
+  },
+  "workspaces": [
+    "client",
+    "server",
+    "shared"
+  ],
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {}
+}

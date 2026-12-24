@@ -1,0 +1,186 @@
+.positionListTitle {
+    margin-left: 24px;
+}
+
+.positionList {
+    max-height: min(700px, 65vh);
+    min-height: 240px;
+    overflow-y: auto;
+    border: 2px solid black;
+    border-radius: 12px;
+    margin: 24px;
+}
+
+.positionList::-webkit-scrollbar {
+    width: 16px;
+}
+
+.positionList::-webkit-scrollbar-track {
+    background: var(--graphite);
+}
+
+.positionList::-webkit-scrollbar-thumb {
+    background-color: var(--black);
+    border-radius: 20px;
+    border: 3px solid var(--graphite);
+}
+
+.currentPosition {
+    border-radius: 12px;
+    border: 2px var(--black) solid;
+    padding: 24px;
+    margin: 15px;
+
+    background-color: var(--graphite);
+    color: var(--turquoise);
+}
+
+.positionNameBlock {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+}
+
+.positionNameBlockMain {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    justify-content: space-between;
+}
+
+.currentPosition_stickers {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0 12px 0;
+
+}
+
+.currentPosition_sticker_block {
+    display: flex;
+    flex-direction: row;
+    margin-right: 20px;
+}
+.currentPosition_stickerKamaz_block {
+    display: flex;
+    flex-direction: row;
+}
+
+.currentPosition_stickerKamaz_block_button {
+    margin-left: 5px;
+}
+
+.currentPosition_sticker_block_button {
+    margin-left: 5px;
+}
+
+.positionName{
+    font-weight: bolder;
+    border-radius: 4px;
+    padding: 0 7px;
+
+    background-color: white;
+
+    color: black
+;}
+
+.addPallet_button {
+    margin: 0;
+    margin-left: auto;
+}
+
+.showHistory_button {
+    margin: 0;
+}
+
+.searchBlock {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 24px;
+}
+
+.searchByNameInput,
+.searchByPalletInput {
+    flex: 1 1 320px;
+    min-width: 0;
+    margin: 0;
+    border-radius: 12px;
+    padding: 20px;
+    border: 2px solid black;
+    background-color: var(--graphite);
+}
+
+.searchByNameInput_Title,
+.searchByPalletInput_Title {
+    display: block;
+    font-size: 3.2em;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.searchByNameInput_input,
+.searchByPalletInput_input {
+    width: 100%;
+    border-radius: 10px;
+    padding: 6px 8px;
+    border: 1px solid var(--sea-wave);
+}
+
+.positionHistoryList {
+    margin: 10px 0;
+}
+
+.currentPositionHistoryList {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0;
+    justify-content: space-between;
+}
+
+.currentPositionHistoryElement {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    flex: 1 1 180px;
+    min-width: 150px;
+}
+
+.currentPositionHistoryElement_info {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.showSelectExcelButton_button{
+    margin-top: 24px;
+}
+
+.buttonShowSelectExcelButton{
+      margin: 24px 0 0 24px;
+}
+
+.excelButtonsRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 24px 24px 0;
+}
+
+.loading-block{
+    margin: 12px;
+}
+
+.loading-text,
+.error-text{
+    font-size: 24px;
+}

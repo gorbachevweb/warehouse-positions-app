@@ -1,0 +1,108 @@
+.AddPosition {
+    border-radius: 12px;
+    border: 2px black solid;
+    padding: 24px;
+    margin: 24px;
+
+    background-color: var(--graphite);
+    color: var(--turquoise);
+}
+
+input {
+    border-radius: 6px;
+    background-color: var(--turquoise);
+}
+
+.addresHeader {
+    margin: 10px 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+}
+
+.addresHeaderTitle {
+    margin-right: 10px;
+}
+
+.addPositionForm {
+    display: flex;
+    flex-direction: column;
+}
+
+.allForms {
+    border: 2px solid var(--black);
+    background-color: var(--black);
+    border-radius: 12px;
+    margin-bottom: 20px;
+    padding: 8px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.add_position_addres {
+    min-width: 0;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 0;
+    border: 1px solid var(--sea-wave);
+    background-color: var(--graphite);
+    color: var(--turquoise);
+}
+
+.position_name {
+    margin-top: 15px;
+}
+
+.add_form_element {
+    margin: 6px 0;
+    display: grid;
+    grid-template-columns: minmax(120px, 45%) 1fr;
+    align-items: center;
+    gap: 8px;
+}
+
+.add_form_element input {
+    width: 100%;
+    min-width: 0;
+}
+
+.add_position_addres_button {
+    background-color: var(--black);
+    border: 2px black solid;
+}
+
+.addPosition_button {
+    border: 2px black solid;
+
+    background-color: var(--black);
+}
+
+.position_nameAndSticker {
+    display: grid;
+    gap: 10px;
+    margin-top: 15px;
+    max-width: 720px;
+    width: 100%;
+}
+
+.position_nameAndSticker_element {
+    display: grid;
+    grid-template-columns: minmax(180px, 240px) 1fr;
+    align-items: center;
+    gap: 12px;
+    max-width: none;
+}
+
+.position_nameAndSticker_element input {
+    width: 100%;
+    min-width: 0;
+}
+
+@media (max-width: 600px) {
+    .position_nameAndSticker_element {
+        grid-template-columns: 1fr;
+    }
+}

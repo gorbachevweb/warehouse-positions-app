@@ -1,0 +1,44 @@
+.positionsExcelContainer {
+    border-radius: 12px;
+    border: 2px solid var(--black);
+    padding: 24px;
+    margin: 24px;
+    background-color: var(--graphite);
+    color: var(--turquoise);
+}
+
+.positionsExcelList {
+    margin-bottom: 16px;
+}
+
+.positionsExcelElement {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 4px 0;
+}
+
+.positionsExcelElement_positionName {
+    margin: 0;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.removeSelectedPosition_button {
+    margin: 0;
+    flex: 0 0 auto;
+}
+
+.selectedPositionsActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 24px;
+}
+
+.createPositionsExcelFileButton,
+.clearSelectedPositions_button {
+    margin: 0;
+}

@@ -1,0 +1,53 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  --black: #0b0c10;
+  --graphite: #1f2833;
+  --light-graphite: #3e4957;
+  --light-gray: #c5c6c7;
+  --turquoise: #66fcf1;
+  --sea-wave: #45a29e;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1 {
+  font-size: clamp(1.75rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+
+button {
+  border-radius: 8px;
+
+  border: 2px var(--black) solid;
+
+  background-color: var(--graphite);
+  color: var(--turquoise);
+
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+  max-width: 100%;
+  white-space: normal;
+}
+button:hover {
+  transition:
+    box-shadow,
+    background-color 0.5s;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  background-color: var(--light-graphite);
+  color: var(--turquoise);
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
