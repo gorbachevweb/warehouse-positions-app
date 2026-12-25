@@ -16,6 +16,4 @@ export type FormsDataEntriesType = Pick<Address,
 
 export interface PositionHistoryCreate extends Omit<PositionHistory, "id"> { }
 
-export interface FirstPositionHistory extends Omit<PositionHistory, "id" | "dateOfChange"> {
-    dateOfChange: "Первое количество:";
-}
+export interface FirstPositionHistory extends Omit<PositionHistory, "id"> { }

@@ -39,13 +39,14 @@ function AddPosition() {
             const stickerInput = document.querySelector('.sticker_input') as HTMLInputElement | null;
             const stickerKamazInput = document.querySelector('.stickerKamaz_input') as HTMLInputElement | null;
             const amountInput = document.querySelector('.amount_input') as HTMLInputElement | null;
+            const arrivalDate = document.querySelector('.arrivalDate_input') as HTMLInputElement | null;
             const positionCommentInput = document.querySelector(
                 '.position_comment_input'
             ) as HTMLInputElement | null;
 
             const positionHistory: FirstPositionHistory[] = [
                 {
-                    dateOfChange: 'Первое количество:',
+                    dateOfChange: arrivalDate?.value ?? '0',
                     countOfChange: amountInput?.value ?? '0',
                     client: '',
                 },
@@ -133,7 +134,11 @@ function AddPosition() {
                     </div>
                     <div className="amount position_nameAndSticker_element">
                         <label className="amount_label" htmlFor="amount">Количество:</label>
-                        <input className="amount_input" id="amount" name="amount" autoComplete="off" />
+                        <input className="amount_input" id="amount" name="amount" required autoComplete="off" />
+                    </div>
+                    <div className="amount position_nameAndSticker_element">
+                        <label className="arrivalDate_label" htmlFor="arrivalDate">Дата первого прихода:</label>
+                        <input className="arrivalDate_input" id="arrivalDate" name="arrivalDate" required autoComplete="off" />
                     </div>
                     <div className="comment position_nameAndSticker_element">
                         <label className="comment_label" htmlFor="comment">Комментарий:</label>
